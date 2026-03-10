@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contekan</title>
+</head>
+<body>
+Pola Bilangan Cacah        : 0, 1, 2, 3, 4      	<br>
+Pola Bilangan Asli Genap       : 2, 4, 6, 8, 10<br>
+Pola Bilangan Segitiga Pascal  : 1, 2, 4, 8, 16<br>
+Pola Bilangan Persegi Panjang  : 2, 6, 12, 20, 30<br>
+  
+Rumus suku ke-n suatu barisan bilangan aritmetika adalah  Un=9-2n.<br>
+Hitung dan tulislah tiga suku pertama barisan bilangan tersebut!<br>
+			U1	= 9 - 2<br>
+				= 7<br>
+			U2	= 9 - 2(2)<br>
+				= 9 - 4<br>
+				= 5<br>
+			U3	= 9 - 2(3)<br>
+					
+</body>
+</html>
